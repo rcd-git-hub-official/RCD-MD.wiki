@@ -1,5 +1,7 @@
 # RCD MD WHATSAPP PLUGIN ❯
-
+<p align="center">
+<img src="https://files.catbox.moe/knfq84.jpg" width="100" height="100" border="10"/>
+</p>
 
 
 ## FRIST GITHUB RAW 🔎
@@ -84,3 +86,12 @@ ALWAYS_ONLINE=false
 AUTO_BLOCK=true
 AUTO_REACT=false
 PREFIX=.
+```
+<details>
+  <summary>RCD MD FEATURES</summary>
+
+-  <kbd>SONG DOWNLOAD 💀</kbd>
+-  <kbd>AUTO REPLY VOICE AND IMAGE </kbd>
+-  <kbd>STATUS AUTO SEND</kbd>
+
+</details>
